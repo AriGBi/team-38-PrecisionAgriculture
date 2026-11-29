@@ -1,0 +1,31 @@
+firm,sector,year,rd_m,currency,segment_share,source
+Deere,PA,2017,1373.0,USD,0.779,10-K
+Deere,PA,2018,1658.0,USD,0.695,10-K
+Deere,PA,2019,1783.0,USD,0.678,10-K
+Deere,PA,2020,1644.0,USD,0.714,10-K FY2021
+Deere,PA,2021,1587.0,USD,0.714,10-K FY2021
+CNH Industrial,PA,2017,957.0,USD,0.415,20-F / 10-K
+CNH Industrial,PA,2018,1061.0,USD,0.42,20-F / 10-K
+CNH Industrial,PA,2019,1030.0,USD,0.419,20-F / 10-K
+CNH Industrial,PA,2020,932.0,USD,0.45,20-F 2020
+CNH Industrial,PA,2021,1236.0,USD,0.466,20-F 2021 (Iveco still included)
+Lely,PLF,2017,30.4,EUR,1.0,estimate: 6.0% x turnover 506
+Lely,PLF,2018,25.0,EUR,1.0,estimate: 6.0% x turnover 416
+Lely,PLF,2019,36.4,EUR,1.0,estimate: 6.0% x turnover 606
+Lely,PLF,2020,40.0,EUR,1.0,estimate: 6.5% x turnover 615
+Lely,PLF,2021,42.8,EUR,1.0,estimate: 7.0% x turnover 611
+Nedap,PLF,2017,23.484,EUR,0.2,annual report; share = estimate (>20%)
+Nedap,PLF,2018,25.873,EUR,0.2,annual report; share = estimate (>20%)
+Nedap,PLF,2019,30.024,EUR,0.2,annual report; share = estimate (>20%)
+Nedap,PLF,2020,35.0,EUR,0.2,press release; share = estimate (>20%)
+Nedap,PLF,2021,36.7,EUR,0.2,press release; share = estimate (>20%)
+GEA,PLF,2017,102.9,EUR,0.13,AR2017 p.30 (total R&D expenditure); share = Dairy Farming 13% of revenue
+GEA,PLF,2018,135.7,EUR,0.15,AR2019 p.50 (2018 restated); share = PG Milking & Dairy Farming ~15% of revenue (rounded)
+GEA,PLF,2019,140.0,EUR,0.133,AR2019 p.50; share = Farm Technologies external revenue 651.0/4879.7 (AR2020 segment note)
+GEA,PLF,2020,142.4,EUR,0.134,AR2020 (own 128.4 + third-party 14.0); share = FT external revenue 619.1/4635.1
+GEA,PLF,2021,137.5,EUR,0.134,AR2021 (own 124.5 + third-party 13.0); share = FT external revenue 629.2/4702.9
+Deere,PA,2016,1394.0,USD,0.791,10-K
+CNH Industrial,PA,2016,860.0,USD,0.417,20-F / 10-K
+Lely,PLF,2016,31.5,EUR,1.0,estimate: >31.5 (company statement)
+Nedap,PLF,2016,20.676,EUR,0.2,annual report; share = estimate (>20%)
+GEA,PLF,2016,98.5,EUR,0.12,AR2016 (total R&D expenses); share = Dairy Farming 12% of revenue
