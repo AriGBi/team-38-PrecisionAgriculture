@@ -258,24 +258,28 @@ The review produced:
 
 | Outcome | Number of pairs |
 |---|---:|
-| Correct links | 48 |
-| Incorrect links | 2 |
+| Correct links | 47 |
+| Incorrect links | 3 |
 | Total reviewed | 50 |
 
 **Estimated precision:**
 
-`Precision = 48 / 50 = 96%`
+`Precision = 47 / 50 = 94%`
 
 The result supports the reliability of the linking procedure on the sector-specific sample.
 
-However, the two incorrect links are informative.
+However, the three incorrect links are informative.
 
-Both concern the consolidation of names within the HITACHI group:
+Two of them concern the consolidation of names within the HITACHI group:
 
 - HITACHI KOKI COMPANY / HITACHI SOLUTIONS.
 - HITACHI / HITACHI KOKI COMPANY.
 
 These cases are particularly interesting because the companies were historically part of the same corporate group, but their ownership structures subsequently changed. In particular, Hitachi Koki was acquired by KKR in 2017, becoming independent from the Hitachi group.
+
+The other incorrect link regards separate legal entities bound by a 50-50 joint venture: 
+
+- CATERPILLAR TRIMBLE CONTROL TECHNOLOGIES/CATERPILLAR --> Caterpillar Trimble Control Technologies (CTCT) is a joint venture between Caterpillar Inc. and Trimble Inc
 
 
 ## 8. Sector-Specific Missed-Link Audit
