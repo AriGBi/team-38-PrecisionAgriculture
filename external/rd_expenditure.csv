@@ -1,31 +1,34 @@
 firm,sector,year,rd_m,currency,segment_share,source
-Deere,PA,2017,1373.0,USD,0.779,10-K
-Deere,PA,2018,1658.0,USD,0.695,10-K
-Deere,PA,2019,1783.0,USD,0.678,10-K
-Deere,PA,2020,1644.0,USD,0.714,10-K FY2021
-Deere,PA,2021,1587.0,USD,0.714,10-K FY2021
-CNH Industrial,PA,2017,957.0,USD,0.415,20-F / 10-K
-CNH Industrial,PA,2018,1061.0,USD,0.42,20-F / 10-K
-CNH Industrial,PA,2019,1030.0,USD,0.419,20-F / 10-K
-CNH Industrial,PA,2020,932.0,USD,0.45,20-F 2020
-CNH Industrial,PA,2021,1236.0,USD,0.466,20-F 2021 (Iveco still included)
-Lely,PLF,2017,30.4,EUR,1.0,estimate: 6.0% x turnover 506
-Lely,PLF,2018,25.0,EUR,1.0,estimate: 6.0% x turnover 416
-Lely,PLF,2019,36.4,EUR,1.0,estimate: 6.0% x turnover 606
-Lely,PLF,2020,40.0,EUR,1.0,estimate: 6.5% x turnover 615
-Lely,PLF,2021,42.8,EUR,1.0,estimate: 7.0% x turnover 611
-Nedap,PLF,2017,23.484,EUR,0.2,annual report; share = estimate (>20%)
-Nedap,PLF,2018,25.873,EUR,0.2,annual report; share = estimate (>20%)
-Nedap,PLF,2019,30.024,EUR,0.2,annual report; share = estimate (>20%)
-Nedap,PLF,2020,35.0,EUR,0.2,press release; share = estimate (>20%)
-Nedap,PLF,2021,36.7,EUR,0.2,press release; share = estimate (>20%)
-GEA,PLF,2017,102.9,EUR,0.13,AR2017 p.30 (total R&D expenditure); share = Dairy Farming 13% of revenue
-GEA,PLF,2018,135.7,EUR,0.15,AR2019 p.50 (2018 restated); share = PG Milking & Dairy Farming ~15% of revenue (rounded)
-GEA,PLF,2019,140.0,EUR,0.133,AR2019 p.50; share = Farm Technologies external revenue 651.0/4879.7 (AR2020 segment note)
-GEA,PLF,2020,142.4,EUR,0.134,AR2020 (own 128.4 + third-party 14.0); share = FT external revenue 619.1/4635.1
-GEA,PLF,2021,137.5,EUR,0.134,AR2021 (own 124.5 + third-party 13.0); share = FT external revenue 629.2/4702.9
-Deere,PA,2016,1394.0,USD,0.791,10-K
-CNH Industrial,PA,2016,860.0,USD,0.417,20-F / 10-K
-Lely,PLF,2016,31.5,EUR,1.0,estimate: >31.5 (company statement)
-Nedap,PLF,2016,20.676,EUR,0.2,annual report; share = estimate (>20%)
-GEA,PLF,2016,98.5,EUR,0.12,AR2016 (total R&D expenses); share = Dairy Farming 12% of revenue
+Deere,PA,2012,1434.0,USD,0.458,"10-K; PPA share estimated as 56.5% of Ag&Turf share (2019 ratio); Ag&Turf 27,123 / (27,123 + C&F 6,378) = 0.810 (JDCC 10-K FY2013)"
+Deere,PA,2013,1477.0,USD,0.470,"10-K; PPA share estimated as 56.5% of Ag&Turf share (2019 ratio); Ag&Turf 29,132 / (29,132 + C&F 5,866) = 0.832 (JDCC 10-K FY2014)"
+Deere,PA,2014,1452.0,USD,0.452,"10-K; PPA share estimated as 56.5% of Ag&Turf share (2019 ratio); Ag&Turf 26,380 / (26,380 + C&F 6,581) = 0.800 (JDCC 10-K FY2015)"
+Deere,PA,2015,1425.0,USD,0.434,"10-K; PPA share estimated as 56.5% of Ag&Turf share (2019 ratio); Ag&Turf 19,812 / (19,812 + C&F 5,963) = 0.769 (JDCC 10-K FY2016)"
+Deere,PA,2016,1389.0,USD,0.447,"10-K; PPA share estimated as 56.5% of Ag&Turf share (2019 ratio); Ag&Turf 18,487 / (18,487 + C&F 4,900) = 0.791 (JDCC 10-K FY2016)"
+Deere,PA,2017,1373.0,USD,0.440,"10-K; PPA share estimated as 56.5% of Ag&Turf (2019 ratio)"
+Deere,PA,2018,1658.0,USD,0.393,"10-K; PPA share estimated as 56.5% of Ag&Turf (2019 ratio)"
+Deere,PA,2019,1783.0,USD,0.383,"10-K FY2021; PPA 13,364 / equipment ops 34,886"
+Deere,PA,2020,1644.0,USD,0.414,"10-K FY2021; PPA 12,962 / equipment ops 31,272"
+Deere,PA,2021,1587.0,USD,0.415,"10-K FY2021; PPA 16,509 / equipment ops 39,737"
+CNH Industrial,PA,2013,1222.0,USD,0.495,"20-F 2014-2015; share = Agriculture revenue 16,763 / total revenues 33,836 (Iveco included in both)"
+CNH Industrial,PA,2014,1106.0,USD,0.467,"20-F 2014-2015; share = Agriculture revenue 15,204 / total revenues 32,555 (Iveco included in both)"
+CNH Industrial,PA,2015,856.0,USD,0.425,"20-F 2015; share = Agriculture revenue 11,025 / total revenues 25,912 (Iveco included in both)"
+CNH Industrial,PA,2016,860.0,USD,0.417,"20-F / 10-K; share = Agriculture revenue / total revenue (Iveco included in both)"
+CNH Industrial,PA,2017,957.0,USD,0.415,"20-F / 10-K; share = Agriculture revenue / total revenue (Iveco included in both)"
+CNH Industrial,PA,2018,1061.0,USD,0.42,"20-F / 10-K; share = Agriculture revenue / total revenue (Iveco included in both)"
+CNH Industrial,PA,2019,1030.0,USD,0.419,"20-F / 10-K; share = Agriculture revenue / total revenue (Iveco included in both)"
+CNH Industrial,PA,2020,932.0,USD,0.45,"20-F 2020; share = Agriculture revenue / total revenue (Iveco included in both)"
+CNH Industrial,PA,2021,1236.0,USD,0.466,"20-F 2021; share = Agriculture revenue / total revenue (Iveco included in both)"
+Lely,PLF,2018,25.0,EUR,1.0,"Lely 2018 results: R&D 6% of turnover 416 (pure dairy after sale of forage division to AGCO in 2017)"
+Lely,PLF,2019,36.4,EUR,1.0,"Lely website: R&D ~6% of revenue x turnover 606 (no year-specific figure)"
+Lely,PLF,2020,40.0,EUR,1.0,"Lely 2020 results press release: R&D 6.5% of sales x turnover 615"
+Lely,PLF,2021,42.8,EUR,1.0,"Lely 2021 results press release: R&D 7% of turnover x turnover 611"
+Nedap,PLF,2017,23.484,EUR,0.2,"annual report; share: Livestock Management >20% of revenue (Nedap investor presentation, Apr 2020), lower bound"
+Nedap,PLF,2018,25.873,EUR,0.2,"annual report; share: Livestock Management >20% of revenue (Nedap investor presentation, Apr 2020), lower bound"
+Nedap,PLF,2019,30.024,EUR,0.2,"annual report; share: Livestock Management >20% of revenue (Nedap investor presentation, Apr 2020), lower bound"
+Nedap,PLF,2020,35.0,EUR,0.2,"press release; share: Livestock Management >20% of revenue (Nedap investor presentation, Apr 2020), lower bound"
+Nedap,PLF,2021,36.7,EUR,0.2,"press release; share: Livestock Management >20% of revenue (Nedap investor presentation, Apr 2020), lower bound"
+GEA,PLF,2017,102.9,EUR,0.13,"AR2017 p.30 (total R&D expenditure); share = Dairy Farming 13% of revenue"
+GEA,PLF,2018,135.7,EUR,0.15,"AR2019 p.50 (2018 restated); share = PG Milking & Dairy Farming ~15% of revenue (rounded)"
+GEA,PLF,2019,140.0,EUR,0.133,"AR2019 p.50; share = Farm Technologies external revenue 651.0/4879.7 (AR2020 segment note)"
+GEA,PLF,2020,142.4,EUR,0.134,"AR2020 (own 128.4 + third-party 14.0); share = FT external revenue 619.1/4635.1"
+GEA,PLF,2021,137.5,EUR,0.134,"AR2021 (own 124.5 + third-party 13.0); share = FT external revenue 629.2/4702.9"

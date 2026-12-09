@@ -1,0 +1,27 @@
+player,layer,all_families,sector_families,sector_families_2018_2022,first_sector_year
+Deere,Machinery,7279,495,282,2000.0
+CNH Industrial,Machinery,5095,425,259,2000.0
+Kubota,Machinery,22682,407,275,2000.0
+AGCO,Machinery,2418,123,61,2000.0
+CLAAS,Machinery,2119,82,27,2000.0
+Valmont,Machinery,246,4,1,2001.0
+Precision Planting,Guidance and sensing hardware,461,65,30,2007.0
+Trimble,Guidance and sensing hardware,1181,57,17,2000.0
+AgJunction / Hemisphere,Guidance and sensing hardware,104,39,4,2001.0
+Raven Industries,Guidance and sensing hardware,131,27,15,2005.0
+Ag Leader,Guidance and sensing hardware,86,27,15,2011.0
+Topcon,Guidance and sensing hardware,4026,21,11,2007.0
+Dickey-john,Guidance and sensing hardware,11,3,0,2012.0
+TeeJet (Spraying Systems),Guidance and sensing hardware,247,2,2,2021.0
+DJI,Guidance and sensing hardware,8478,2,2,2018.0
+Hexagon,Guidance and sensing hardware,799,1,0,2016.0
+Climate LLC,"Software, data and algorithms",167,79,31,2007.0
+Iteris,"Software, data and algorithms",59,11,0,2015.0
+Farmers Edge,"Software, data and algorithms",24,10,8,2001.0
+Sentera,"Software, data and algorithms",19,9,9,2018.0
+PrecisionHawk,"Software, data and algorithms",6,2,0,2014.0
+Taranis,"Software, data and algorithms",15,1,0,2015.0
+Granular,"Software, data and algorithms",0,0,0,
+CropX,"Software, data and algorithms",4,0,0,
+Proagrica / SST,"Software, data and algorithms",3,0,0,
+AgEagle / MicaSense,"Software, data and algorithms",6,0,0,

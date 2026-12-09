@@ -1,174 +1,86 @@
-# Appropriability: is Precision Agriculture patent-heavy or secrecy-heavy?
+# Appropriability in Precision Agriculture
 
-## Question and approach
+## Our approach
 
-Do innovators in Precision Agriculture (PA) capture the returns from innovation mainly through patents, or through other mechanisms such as trade secrets, lead time and complementary assets?
+**Is Precision Agriculture patent-heavy or secrecy-heavy?** Our study is built on patent data, so we need to know which parts of PA are protected, and therefore visible, through patents. Secrecy leaves no trace in patent data: a firm with few patents may rely on secrecy, contracts or access control, or may simply not innovate in that area. For this reason **we do not infer secrecy from missing patents**. We build the answer from five pieces of evidence, each covering a part of the question the others cannot:
 
-Secrecy leaves no trace in patent data, so the answer cannot come from a single indicator. It is built in two ways:
+1. Literature study: what firms report about the effectiveness of patents and secrecy for each technology layer of PA.
+2. Patents of the important players: whether the 26 players named in market reports patent in PA, and how widely.
+3. Patent propensity over time: whether the two leaders patented more or less of their PA innovation as the sector grew.
+4. Comparison with a similar sector: whether Precision Livestock Farming shows the same pattern.
+5. Other protection mechanisms: what firms use where they do not patent.
 
-- **Relatively.** "Patent-heavy" only has meaning with respect to a reference. PA is compared with **Precision Livestock Farming (PLF)**, the application of the same paradigm (sensing, data analysis and automated action in agricultural production) to farm animals instead of crops (Berckmans, 2017), and with the benchmark of all patents.
-- **By triangulation.** Four complementary questions are answered in sequence, each one addressing what the previous one leaves open: *how much* PA patents, *how* it uses its patents, *what* it patents, and *how* it protects what it does not patent.
+## 1. How effective are patents and secrecy for PA's technologies?
 
-The analysis combines PATSTAT patent families (2000–2022), R&D data from company filings, firm disclosures and appropriability surveys.
+Surveys of firms are the only evidence on secrecy that does not come from patent data, so they are the first part of our answer. PA combines technologies that are protected in different ways, so we divide it into three layers (machinery; guidance and sensing hardware; software, data and algorithms) and look at the industry closest to each.
 
-## PA and PLF: two comparable sectors
+A competitor can buy a machine and take it apart, so secrecy is hard to keep for machinery and patents are the natural protection. Guidance and sensing systems combine hardware with firmware and calibration that cannot be seen from outside. Software, algorithms and data can be kept internal or offered only through a platform, so they can be protected without patents.
 
-PLF applies the same paradigm as PA (sensing, data analysis and automated action in agricultural production) to animals instead of crops. PLF shares with PA the characteristics that the literature identifies as the main drivers of the choice between patents and secrecy (Levin et al., 1987; Cohen, Nelson & Walsh, 2000):
+The surveys confirm this divide:
+- Machinery: **special purpose machinery, which includes agricultural machinery, is one of the few industries in which patents are rated at least as effective as secrecy** (48.8% vs 45.1% of product innovations; Cohen, Nelson & Walsh, 2000). In Europe, machinery has the smallest gap between trade secrets and patents among the industries relevant to PA: 61.2% vs 53.4% of innovating firms (7.8 points), against 14.1 points in electrical equipment, 17.0 in motor vehicles and 19.5 in computer, electronic and optical equipment (Wajsman & García-Valero, 2017).
+- Guidance and sensing: **for navigation equipment, precision instruments and communications equipment, secrecy is rated far more effective than patents** (47–49% vs 26–29%).
+- Software and data: for computers the two are close (44.2% vs 41.0%), but **software start-ups rank patents last** among their sources of competitive advantage (Graham et al., 2009).
 
-- **Same nature of innovation.** Both are machinery sectors: mechanical engineering accounts for 64% of PA and 56% of PLF patents, against 23% for all patents, and "other special machines" alone covers about 55% of each sector. In both, innovation is largely **embodied in physical equipment**, and instruments have a similar weight (19% and 21%).
-- **Same life-cycle stage.** Both sectors grow much faster than the patent system as a whole and take off in the same decade, PA from about 2013 and PLF from about 2016. Over 2014–2022 they grow at similar rates (13.9% and 12.3% per year).
+Firm size also matters: 69% of US firms with more than USD 1 billion of sales rate patents as important, against 24% of firms below USD 10 million (Mezzanotti & Simcoe, 2022). The literature therefore indicates that **patents are an effective protection for PA's machinery and a weaker one for its guidance, sensing, software and data layers**. The next sections check whether PA's firms behave this way.
 
-The two sectors differ in who innovates. PA is **more company-driven** (62% of patents filed by firms, against 48% in PLF) and **more concentrated**: its five leading firms (Deere, Kubota, CNH Industrial, AGCO, CLAAS) hold 28% of patents (HHI 207), while PLF's leaders (DeLaval, Lely, BouMatic, GEA) hold 15% (HHI 74). PA is led by large, diversified machinery groups with strong **complementary assets**, such as dealer and service networks and data platforms. These assets matter for appropriability, since they allow firms to capture value without relying only on patents (Teece, 1986).
+## 2. Do the important players patent?
 
-## Findings
+We selected **26 important players from market reports, before looking at patent data**. If we had selected them from patents, every player would patent by construction and the firms relying on other mechanisms would be invisible. Each player is assigned to a layer according to what it sells, and we searched PATSTAT by applicant name for its PA patent families (priority years 2000–2022).
 
-### 1. How much does PA patent? Less than PLF 
-Patent propensity measures how many patent families a firm files per unit of R&D expenditure (Scherer, 1983; Arundel & Kabla, 1998). Two versions are computed for each firm *i*:
+| Technology layer | Players | PA families | Median per player | Players with no PA family |
+|---|---:|---:|---:|---:|
+| Machinery | 6 | 1,536 | **265** | 0 |
+| Guidance and sensing hardware | 10 | 244 | **24** | 0 |
+| Software, data and algorithms | 10 | 112 | **2** | 4 |
 
-$$
-\text{Overall propensity}_i = \frac{\text{patent families of firm } i \text{ per year}}{\text{total R\&D of firm } i \text{ per year (€ million)}}
-$$
+**Patenting falls sharply from the machinery to the software layer: the median goes from 265 families to 24 and then to 2.** All six machinery makers have patented in PA since 2000–2001. In the software layer, four players hold no PA family and **one firm, Climate LLC (Bayer), holds 79 of the 112 families**, consistent with large firms engaging more with patents.
 
-$$
-\text{Sector propensity}_i = \frac{\text{PA (or PLF) patent families of firm } i \text{ per year}}{\text{R\&D of firm } i \text{ per year (€ million)} \times \text{segment share of revenue}_i}
-$$
+**The divide is not a matter of firm size**: small hardware specialists such as Ag Leader and Raven Industries hold 27 PA families each, against 10 or none for software firms of similar size such as Farmers Edge and CropX. The firms' patents therefore follow the same divide as the literature.
 
-Patent families are counted over priority years 2017–2022 and R&D over 2016–2021 (one-year lag; Hall, Griliches & Hausman, 1986); both are annual averages. The pooled value of a sector sums families and segment R&D over its firms:
+### How widely do they protect their patents?
 
-$$
-\text{Pooled sector propensity} = \frac{\sum_i \text{sector patent families}_i \text{ per year}}{\sum_i \text{segment R\&D}_i \text{ per year}}
-$$
+Counting patents shows whether players patent, not how much they value their patents. **Filing the same invention in several countries is costly, so firms extend abroad the patents they value most** (Squicciarini, Dernis & Criscuolo, 2013). We count the patent offices of each family (excluding the PCT filing itself), on priority years 2012–2019 to leave time for later extensions.
 
-Results:
+**In every layer, the important players protect their PA patents more widely than the average PA family**: 2.5 offices on average for machinery, 3.6 for guidance and sensing and 5.0 for software and data, against 2.3 for all PA families, and more than 80% of their families are filed in the US, against 58%. The software figure comes mostly from Climate LLC (69 of the 96 families, 6.2 offices on average). **When the important players patent, they treat their patents as valuable assets.**
 
-| Sector | Firm | Overall propensity | Sector propensity |
-|---|---|---|---|
-| PA | Deere | 0.34 | 0.05 |
-| PA | CNH Industrial | 0.45 | 0.13 |
-| PLF | Lely | 0.71 | 0.12 |
-| PLF | GEA | 0.44* | 0.02 |
-| PLF | Nedap | 0.33* | 0.20 |
-| **PA** | **Pooled** | | **0.08** |
-| **PLF** | **Pooled** | | **0.10** |
+## 3. Are PA's leaders patenting more or less of what they develop?
 
-*Patent families per year per € million of R&D per year, 2017–2022. \*For GEA and Nedap, livestock is only a small part of the group (13–15% and about 20% of revenue), so their overall propensity mainly reflects their other businesses; only their sector propensity is informative.*
+Counting patents shows whether firms patent, not whether they patent a growing or shrinking part of their innovation. **Patent propensity, patent families relative to R&D expenditure, measures how much of the innovation effort a firm turns into patents.** If PA's leaders were moving towards secrecy as the sector becomes more digital, their propensity would fall.
 
+We compute it for Deere and CNH Industrial, PA's two largest patentees and the only ones with long public R&D series. PA families with priority year *t* are divided by R&D of year *t − 1*, to allow for the time between research and filing. No firm discloses R&D on precision technology, so we prorate total R&D by the revenue share of the narrowest disclosed segment: Production & Precision Agriculture for Deere (estimated before 2019 from its 2019 ratio to Agriculture & Turf) and Agriculture for CNH Industrial. These segments also include conventional machinery, so **we read the propensity as a trend**, which is comparable because the same firms are followed with the same definition every year. We also track PA's share of each firm's patent families, which needs no R&D data.
 
-- **PLF firms file about 1.3 times more sector patents per euro of R&D than PA firms**, and the result holds when GEA or Nedap are excluded from the sample (PLF/PA = 1.7 and 1.1).
-- **The cleanest comparison confirms it.** Lely, the only pure livestock player, for which no allocation of R&D is needed, files 0.71 patent families per € million of R&D: about **twice Deere** and **60% more than CNH Industrial**, even though the two PA leaders spend 25–40 times more on R&D.
-- PLF's patenting may be further supported by its veterinary-diagnostics component (about 14% of its patents), a field in which patents are rated more effective than secrecy (Cohen, Nelson & Walsh, 2000).
+| Firm, years | PA families per USD billion of segment R&D | PA share of the firm's families |
+|---|---:|---:|
+| Deere, 2013 → 2020 | 15 → 154 | 3.5% → 17.6% |
+| CNH Industrial, 2014 → 2019 | 20 → 182 | 4.6% → 15.6% |
 
-**PA's leading firms convert R&D into patents less intensively than livestock-technology firms.**
+**The propensity of both leaders rose about tenfold, and PA's share of their patent families about fourfold.** For the propensity per dollar of precision R&D to have stayed constant, the share of segment R&D devoted to precision technology would have had to grow tenfold in six to seven years. More plausibly, **the leaders patented an increasing part of their precision technology: they are moving towards patents, not away from them.** CNH Industrial's drop in 2020 concerns its whole patent portfolio and is not interpreted.
 
-### 2. Do the patents PA files matter? Yes: they are few, but strongly protected
+## 4. Does the same pattern appear in Precision Livestock Farming?
 
-Filing, extending and maintaining patents is costly: where patents matter, firms invest in them, extending protection to several countries and pursuing applications until grant (Harhoff, Scherer & Vopel, 2003; Squicciarini, Dernis & Criscuolo, 2013).
+**Criterion: PLF is close to PA both in market and in technology.** It serves the same customers (farms) and applies the same paradigm, sensing, data analysis and automated action, to animals instead of crops. The CPC classes confirm the technology overlap: outside their application classes, the two sectors share management software (G06Q), computing and AI (G06F, G06N) and image processing and recognition (G06T, G06V), and differ in the technologies tied to the object being managed (vehicle guidance and positioning in PA; animal identification, weighing and health informatics in PLF). In a sample of 30 PLF families, 26 of the 28 with an English title (93%) clearly concern sensing, data or robotics applied to farm animals.
 
-Both sectors invest in their patents more than the average patentee: their international filing, number of offices and grant rate are all above the benchmark of all patents. About half of recent PLF patents (51% in 2018–2022, against 23% in PA) are filed only in China, mostly by universities and public research institutes responding to national incentives, and are rarely extended abroad; they are excluded from the comparison, since they lower international indicators regardless of firms' strategies.
+We applied **the same check as in Section 2 to 21 PLF players** selected from market reports and assigned to the same three layers. Equipment makers hold a median of **24 PLF families**, led by the milking-robot makers DeLaval (167) and Lely (137); sensing specialists a median of **2**; and **none of the four software and data companies holds a PLF family**. Levels are lower than in PA because PLF is a smaller sector made of smaller firms, but **the pattern across layers is the same**. The divide between machinery and software is therefore typical of precision technologies in agriculture rather than specific to PA.
 
-| | PA | PLF |
-|---|---|---|
-| Patent offices per family, 2012–2017 | 2.7 | 2.2 |
-| Patent offices per family, 2018–2022 | 2.6 | 1.8 |
-| Grant rate, 2012–2017 | 84% | 69% |
-| Share with an international (PCT) application, 2018–2022 | 38% | 36% |
+## 5. How the sector protects what it does not patent
 
-- **PA patents are protected in more countries** in both periods, and the gap widens over time.
-- **PA patents are granted more often** (84% vs 69%). Both differences are statistically significant (p < 0.001).
-- International (PCT) filing is similar in the two sectors.
+Sections 2–4 show where patents are missing, but not what takes their place. Instead of inferring it, **we looked for direct evidence of the mechanisms firms use**: court cases, industry agreements and company filings, across the sector rather than for one firm.
 
-**Together with finding 1: PA firms file fewer patents per euro of R&D, but invest more in each of them. They patent selectively.**
+- **Machinery and planting systems: patents, enforced in court.** Deere v. AGCO/Precision Planting and Deere v. Kinze and Ag Leader (planting systems), and AgJunction v. Raven Industries (guidance and control).
+- **Embedded software and diagnostics: proprietary tools and dealer networks.** In the 2023 right-to-repair agreements, Deere, CNH Industrial, AGCO, Kubota and CLAAS (about 70% of US agricultural machinery sales) keep diagnostic tools under their control and have their intellectual property respected; the FTC sued Deere over dealer-only repair software in 2025.
+- **Farm data: contracts and proprietary platforms.** The EU Code of Conduct on agricultural data sharing by contractual agreement, co-signed by the European machinery association (CEMA), and platforms such as John Deere Operations Center, FendtOne (AGCO) and CLAAS 365FarmNet.
+- **Know-how: trade secrets alongside patents.** Deere and CNH Industrial report protecting their intellectual property through patents, trade secrets and confidentiality agreements together.
 
-### 3. What does PA patent? Mainly technology embedded in machinery
+**Patents are used and defended for machinery; for software, diagnostics and data, the sector relies on control of access and on contracts.**
 
-Finding 2 shows that PA firms patent selectively: they do not patent everything, but what they patent they protect strongly. The next question is *which* innovations they choose to patent, and which they leave out.
+## Conclusion - Paragraph
 
-Not all innovations can be protected in the same way (Levin et al., 1987; Cohen, Nelson & Walsh, 2000; Arundel, 2001):
-- **Technology embedded in a machine**, such as an auto-steering system mounted on a tractor, can be inspected and copied by anyone who buys the machine. Secrecy does not work, so firms **patent** it.
-- **Software and data**, such as the algorithm that decides how much fertiliser to apply or the platform storing a farm's yield data, run on the firm's own systems and are not visible to competitors. Firms can keep them **secret**; software is also only partly patentable in Europe (Art. 52 EPC).
+We find that **Precision Agriculture is patent-heavy on the side of the machinery makers, and increasingly so, while much of its software and data layer escapes patent data**.
+We started from survey evidence, which points this way: **agricultural machinery is one of the few industries in which patents are rated at least as effective as secrecy** (48.8% vs 45.1% of innovations; Cohen, Nelson & Walsh, 2000), and in Europe machinery firms use trade secrets only slightly more often than patents (61.2% vs 53.4%; EUIPO, 2017), whereas **for navigation equipment and precision instruments secrecy is rated far more effective** (about 48% vs 27%), and software start-ups rank patents last (Graham et al., 2009).
 
-If PA relies on patents for hardware and on secrecy for software and data, its patents should be concentrated on technology embedded in machinery, and its software patenting should not keep pace with its digital investment.
+We then checked the patent portfolios of the 26 important players named in market reports and **found the same divide**: the six machinery manufacturers hold 1,536 PA patent families (median 265), the ten guidance and sensing specialists 244 (median 24), and the ten software and data companies 112 (median 2), with four of them holding none and most of the rest held by a single firm, Climate LLC, part of Bayer. **The divide is not a matter of firm size**: small hardware specialists such as Ag Leader and Raven Industries hold 27 PA families each, against 10 or none for software firms of similar size such as Farmers Edge and CropX.
+When the important players patent, **they protect widely**: their PA families are filed in 2.5 to 5 offices on average, against 2.3 for all PA families, and more than 80% of them in the US.
 
-**How it is measured.** Each patent is assigned to one of three technology layers, based on its classification codes:
+Counting patents shows whether firms patent, not whether they patent more or less of what they develop; for this we used patent propensity, patent families per dollar of R&D, which measures how much of the innovation effort a firm turns into patents. If PA's leaders were shifting towards secrecy as the sector becomes more digital, their propensity would fall. We observe the opposite: Deere's and CNH Industrial's PA families per dollar of segment R&D **rose about tenfold** between 2013 and 2019–2020, and PA's share of their patent families from about 4% to 16–18%, so the leaders are **moving towards patents**, not away from them.
 
-| Layer | What it contains | Examples in PA |
-|---|---|---|
-| **Control & sensing** | sensors, measurement, positioning, control, communication | auto-steering, GPS positioning, soil sensors |
-| **Data & software** | computing, artificial intelligence, management IT, image analysis | farm management software, yield data analysis |
-| **Mechanical only** | none of the above | ploughs, sprayer booms |
-
-**Results.**
-
-| Share of patents, 2018–2022 | PA | PLF |
-|---|---|---|
-| Control & sensing | ≈ 40% | ≈ 20% |
-| Data & software | 29% | 39% |
-
-- **PA patents mainly the digital technology built into its machines.** Control and sensing account for about 40% of PA patents, twice the share in PLF. This is the innovation that competitors could copy from the product, for which patents are the effective protection.
-- **PA's leaders concentrate on the same technologies.** The five leading firms file 38% of PA's control and sensing patents, against 27% of its mechanical patents.
-- **Digital investment grows, software patents do not.** If PA firms protected their digital innovation mainly through patents, their software and data patents should grow together with their investment in digital technology. They do not. The share of software and data patents in PA rises until about 2020 (from 13% in 2000–2011 to 29% in 2018–2022) and then **stops growing**, while PA's leading firms keep expanding their digital activities.This is visible, for example, in their acquisitions of digital-technology companies: Blue River Technology (computer vision and machine learning, USD 305 million, 2017) and Bear Flag Robotics (autonomous driving, USD 250 million, 2021) by Deere, and Raven Industries (precision-agriculture technology, USD 2.1 billion, 2021) by CNH Industrial, described by the firm as part of its digital transformation strategy. A growing part of PA's digital innovation is therefore not reflected in patents.
-
-**PA patents what competitors could copy from its machines, while its software patenting does not keep pace with its digital investment.** Patent data alone cannot say whether this software is kept secret or simply not developed: finding 4 answers with evidence from outside the patent system.
-
-### 4. How is the rest protected? Access control, contracts, secrecy and complementary assets
-
-Patent data show what is *not* patented; firm disclosures, legal cases and surveys show how it is protected.
-
-- **Patents are one mechanism among several.** Deere relies on a combination of patents, trademarks, copyrights, trade secret laws and confidentiality agreements, states that none of its businesses depends on any single patent or group of patents, relies heavily on its trademarks, and lists trade secret theft among its intellectual property risks (10-K, 2021). CNH Industrial reports owning patents, trade secrets, licences and trademarks, and describes its trademarks as integral to its business (20-F, 2021).
-- **Proprietary software is protected by restricting access.** In January 2025 the US Federal Trade Commission sued Deere, alleging that its fully functional diagnostic and calibration software was available only to authorised dealers, so that some repairs could only be performed by them. In 2026 Deere agreed to provide the same repair resources, including software, to farmers and independent repairers for ten years. Deere's machines contain substantial proprietary software, protected by **controlling access**, not by patenting, and its value was captured through the **dealer network**, a complementary asset.
-- **Farm data are protected by contracts and secrecy.** The EU Code of Conduct on agricultural data sharing (2018), promoted by farmers' associations and the agricultural machinery industry, regulates access to farm data by contractual agreement and acknowledges that many agribusinesses treat these data as confidential. Trade secrets are the main legal instrument for protecting data shared between firms in the agri-food sector (Radauer, Searle & Bader, 2023).
-- **Survey evidence points the same way.** For the industries underlying PA, US R&D labs rate patents and secrecy similarly effective for special-purpose machinery, but secrecy far more effective for navigation, instruments and communications, the technologies of PA's digital layer (Cohen, Nelson & Walsh, 2000). For process innovations, secrecy is rated more effective than patents in almost all industries. A recent US survey confirms that trade secrets are generally viewed as more important than patents (Mezzanotti & Simcoe, 2022).
-
-| Industry (Cohen, Nelson & Walsh, 2000) | Relevant for | Secrecy effective (%) | Patents effective (%) |
-|---|---|---|---|
-| Special purpose machinery | PA and PLF machinery | 45 | 49 |
-| Search / navigational equipment | PA guidance and positioning | 49 | 29 |
-| Precision instruments | Sensors | 47 | 26 |
-| Communications equipment | Connectivity | 47 | 26 |
-| Computers | Data & software | 44 | 41 |
-| Medical equipment | PLF diagnostics | 51 | 55 |
-
-*Share of product innovations for which each mechanism is considered effective (US R&D labs, 1994).*
-
-**PA's software and data are not missing from its innovation: they are protected outside the patent system.**
-
-## Conclusion
-
-**Precision Agriculture is not patent-heavy. It follows a hybrid appropriability regime, in which patents protect innovation embedded in machinery, while software and data are protected through access control, contracts and trade secrets, and returns are captured through complementary assets.**
-
-The four findings build on each other:
-
-1. PA's leading firms **patent less per euro of R&D** than livestock-technology firms: Lely files twice as many patents per euro of R&D as Deere.
-2. The patents they do file are **protected more strongly**: in more countries and more often granted. Patents matter to PA, but they are used **selectively**.
-3. They patent mainly **control and sensing technology built into their machines**, the innovation that competitors could copy from the product; software and data patents stop growing just as digital investment accelerates.
-4. Their software and data are protected **outside the patent system**: by restricting access to proprietary software, by contracts and confidentiality on farm data, and by the dealer and service networks through which value is captured.
-
-This regime fits the structure of the sector. PA is led by a few large machinery groups whose dealer networks, brands and data platforms allow them to appropriate the returns from innovation without patenting all of it (Teece, 1986). As the software and data layer grows in importance, the weight of non-patent mechanisms in PA is likely to increase.
-
-## Limitations
-
-- Secrecy cannot be observed directly: it is inferred from what is not patented and from qualitative evidence.
-- Patent propensity is based on five firms with public R&D data, with R&D attributed to segments by revenue shares. DeLaval and BouMatic, two leading PLF patentees, do not disclose R&D.
-- Survey evidence refers to US firms and broad industries.
-
-## References
-
-- Arundel, A. (2001). The relative effectiveness of patents and secrecy for appropriation. *Research Policy*, 30(4), 611–624.
-- Arundel, A., & Kabla, I. (1998). What percentage of innovations are patented? Empirical estimates for European firms. *Research Policy*, 27(2), 127–141.
-- Berckmans, D. (2017). General introduction to precision livestock farming. *Animal Frontiers*, 7(1), 6–11.
-- CNH Industrial N.V. Form 20-F and 10-K (2016–2021). U.S. Securities and Exchange Commission.
-- Cohen, W. M., Nelson, R. R., & Walsh, J. P. (2000). *Protecting their intellectual assets: Appropriability conditions and why U.S. manufacturing firms patent (or not)*. NBER Working Paper No. 7552.
-- Deere & Company. Form 10-K (fiscal years 2016–2021). U.S. Securities and Exchange Commission.
-- EU Code of Conduct on agricultural data sharing by contractual agreement (2018). Copa-Cogeca, CEMA et al.
-- Federal Trade Commission (2025). FTC, states sue Deere & Company to protect farmers from unfair corporate tactics, high repair costs. Press release, 15 January 2025.
-- Federal Trade Commission (2026). FTC, states secure settlement with Deere & Company advancing farmers' right to repair. Press release.
-- Fuglie, K. (2016). The growing role of the private sector in agricultural research and development world-wide. *Global Food Security*, 10, 29–38.
-- GEA Group AG. Annual reports (2016–2021); Lely, annual results (2016–2021); Nedap N.V., annual reports and figures (2016–2021).
-- Hall, B. H., Griliches, Z., & Hausman, J. A. (1986). Patents and R&D: Is there a lag? *International Economic Review*, 27(2), 265–283.
-- Harhoff, D., Scherer, F. M., & Vopel, K. (2003). Citations, family size, opposition and the value of patent rights. *Research Policy*, 32(8), 1343–1363.
-- Levin, R. C., Klevorick, A. K., Nelson, R. R., & Winter, S. G. (1987). Appropriating the returns from industrial research and development. *Brookings Papers on Economic Activity*, 1987(3), 783–831.
-- Mezzanotti, F., & Simcoe, T. (2022). *Innovation and appropriability: Revisiting the role of intellectual property*. CES Working Paper 22-09, U.S. Census Bureau.
-- Radauer, A., Searle, N., & Bader, M. A. (2023). The possibilities and limits of trade secrets to protect data shared between firms in agricultural and food sectors. *World Patent Information*, 73, 102183.
-- Scherer, F. M. (1983). The propensity to patent. *International Journal of Industrial Organization*, 1(1), 107–128.
-- Squicciarini, M., Dernis, H., & Criscuolo, C. (2013). *Measuring patent quality: Indicators of technological and economic value*. OECD STI Working Papers, 2013/03.
-- Teece, D. J. (1986). Profiting from technological innovation. *Research Policy*, 15(6), 285–305.
+Applying the same check to a similar sector, **Precision Livestock Farming**, we find **the same pattern**: its milking-robot makers patent heavily (DeLaval 167 families, Lely 137), its sensing specialists little (median 2), and none of its software and data companies holds a patent family. Finally, we looked for what replaces patents where they are missing: manufacturers enforce their planting and guidance patents in court, while **software, diagnostics and farm data are controlled through proprietary tools, dealer networks and contracts**, as shown by the right-to-repair agreements of five major manufacturers and the industry's code of conduct on data sharing. **What patent data cannot see is therefore the software, data and analytics layer of PA**, the farm-management platforms, prescription maps and image analytics that market reports count among the sector's important players: patent counts describe PA's machinery well and its digital services poorly.
