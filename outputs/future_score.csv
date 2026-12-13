@@ -1,0 +1,18 @@
+firm,quadrant,action,families,families before,IP potential,early recognition,present,future,position,entry,robustness,note
+BAYER,Leader,,14,42,0.5,0.6097560975609756,86.16096260718685,93.75,confirmed vision,incumbent,5 of 5,
+YANMAR,Leader,,107,61,0.7850467289719626,0.25,77.30252356339314,85.0,bet not yet validated,incumbent,5 of 5,
+TOPCON,Leader,,6,7,0.3333333333333333,0.42857142857142855,85.68336162988116,84.9264705882353,confirmed vision,incumbent,4 of 5,few families: to verify
+IBM,Visionary,partner?,9,10,0.2222222222222222,0.38461538461538464,69.60551213492391,80.06535947712419,confirmed vision,diversifying entrant,5 of 5,few families: to verify
+CLAAS,Visionary,partner?,18,13,0.05555555555555555,0.5454545454545454,70.13746083356762,77.10144927536231,undervalued by its owner,incumbent,4 of 5,
+BASF,Leader,,23,17,0.5217391304347826,0.05555555555555555,75.6937062937063,74.66666666666667,bet not yet validated,incumbent,4 of 5,
+AGCO,Niche player,,68,51,0.1323529411764706,0.2647058823529412,74.38322981366458,70.17543859649123,undervalued by its owner,incumbent,3 of 5,
+KUBOTA,Challenger,partner?,159,192,0.1761006289308176,0.13450292397660818,77.36548729683741,68.66028708133972,bet not yet validated,incumbent,4 of 5,
+AG LEADER TECHNOLOGY,Niche player,,7,9,0.0,0.3333333333333333,66.6403823037217,66.88888888888889,undervalued by its owner,incumbent,5 of 5,few families: to verify
+ISEKI,Niche player,,27,24,0.14814814814814814,0.09523809523809523,60.86493162337238,65.43478260869566,neither,incumbent,5 of 5,
+CNH,Challenger,partner?,130,190,0.08461538461538462,0.1881720430107527,76.36407867494825,65.15151515151516,neither,incumbent,5 of 5,
+BOSCH,Niche player,,5,15,0.0,0.06666666666666667,59.56668473841149,57.166666666666664,neither,incumbent,5 of 5,few families: to verify
+KINZE MANUFACTURING,Niche player,,6,0,0.0,,75.54679863147605,56.0,no track record,incumbent,5 of 5,few families: to verify
+AUTONOMOUS SOLUTIONS,no future score,,0,18,,,81.07419536984754,,,diversifying entrant,,too few recent families: not on the quadrant
+TOKYO KEIKI,no future score,,1,8,,,66.07647385984427,,,diversifying entrant,,too few recent families: not on the quadrant
+AMVAC,no future score,,0,0,,,65.32425892316999,,,diversifying entrant,,too few recent families: not on the quadrant
+AMAZONEN WERKE H DREYER,no future score,,3,1,,,57.05248044965787,,,incumbent,,too few recent families: not on the quadrant

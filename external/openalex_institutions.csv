@@ -1,0 +1,79 @@
+firm,alias,id,name,country,works
+AGCO,AGCO,I4210165846,AGCO (Germany),DE,52
+AGCO,AGCO,I4210126500,AGCO (United States),US,29
+AGCO,AGCO,I4210108772,AGCO (United Kingdom),GB,3
+AGCO,AGCO,I882437043,AGCO (Netherlands),NL,1
+AGCO,AGCO,I4210127479,AGCO (France),FR,3
+AMAZONEN WERKE H DREYER,Amazonen,I4210162124,Amazonen-Werke (Germany),DE,37
+AUTONOMOUS SOLUTIONS,Autonomous Solutions,I4210100925,Autonomous Solutions (United States),US,32
+AUTONOMOUS SOLUTIONS,Autonomous Solutions,I4210132845,Riptide Autonomous Solutions (United States),US,2
+BASF,BASF,I4210107087,BASF (Germany),DE,14289
+BASF,BASF,I3019562804,BASF (United States),US,2560
+BASF,BASF,I4210139225,BASF (Switzerland),CH,326
+BASF,BASF,I4210111758,BASF (China),CN,268
+BASF,BASF,I4210098587,BASF (Netherlands),NL,133
+BASF,BASF,I4210137130,BASF (France),FR,170
+BASF,BASF,I4210161497,BASF (United Kingdom),GB,85
+BASF,BASF,I4405274719,BASF Japan Ltd. (Japan),JP,109
+BASF,BASF,I4210152135,BASF (Canada),CA,73
+BASF,BASF,I4405290644,BASF (Australia),AU,34
+BAYER,Bayer,I67348948,Bayer (Germany),DE,22305
+BAYER,Bayer,I150569930,Bayer (United States),US,6680
+BAYER,Bayer,I4210092757,Bayer (Belgium),BE,306
+BAYER,Bayer,I4210166400,Bayer (France),FR,787
+BAYER,Bayer,I4210118401,Bayer (Switzerland),CH,856
+BAYER,Bayer,I4210166605,Bayer (United Kingdom),GB,718
+BAYER,Bayer,I4210162433,Bayer (Japan),JP,591
+BAYER,Bayer,I4210124432,Bayer (Italy),IT,324
+BAYER,Bayer,I4210146241,Bayer (China),CN,373
+BAYER,Bayer,I4210110034,Bayer (Canada),CA,345
+BAYER,Monsanto,I1295346377,Monsanto (United States),US,7744
+BAYER,Monsanto,I4210086672,Monsanto (Brazil),BR,174
+BAYER,Monsanto,I4210154049,Monsanto (United Kingdom),GB,98
+BAYER,Monsanto,I4210111710,Monsanto (India),IN,55
+BAYER,Monsanto,I2802879997,Monsanto (Canada),CA,55
+BAYER,Monsanto,I4405264961,Monsanto Japan Ltd. (Japan),JP,29
+BOSCH,Robert Bosch,I889804353,Robert Bosch (Germany),DE,9508
+BOSCH,Robert Bosch,I4210120115,Robert Bosch (United States),US,1832
+BOSCH,Robert Bosch,I4210151956,Robert Bosch (India),IN,1396
+BOSCH,Robert Bosch,I4210127256,Robert Bosch (Australia),AU,151
+BOSCH,Robert Bosch,I4210091347,Robert Bosch (China),CN,161
+BOSCH,Robert Bosch,I4210156055,Robert Bosch (Netherlands),NL,92
+BOSCH,Robert Bosch,I4400573228,Robert Bosch (Hungary),HU,241
+BOSCH,Robert Bosch,I4210145457,Robert Bosch (Taiwan),TW,11
+CLAAS,CLAAS,I4210100859,Claas (Germany),DE,92
+CNH,CNH Industrial,I4210152970,CNH Industrial (Italy),IT,77
+CNH,CNH Industrial,I4210148625,CNH Industrial (United States),US,38
+CNH,CNH Industrial,I4210089100,CNH Industrial (Belgium),BE,17
+CNH,CNH Industrial,I4210102001,CNH Industrial (Netherlands),NL,37
+CNH,CNH Industrial,I4210098662,CNH Industrial (Switzerland),CH,1
+CNH,CNH Industrial,I4210159721,CNH Industrial (United Kingdom),GB,3
+CNH,CNH Industrial,I4210106657,CNH Industrial (Canada),CA,3
+CNH,CNH Industrial,I4210122225,CNH Industrial (Austria),AT,1
+CNH,CNH Industrial,I1301182553,CNH Industrial (Czechia),CZ,1
+CNH,CNH Industrial,I4210095250,CNH Industrial (Germany),DE,0
+IBM,IBM,I1341412227,IBM (United States),US,54482
+IBM,IBM,I4210129961,IBM (India),IN,4147
+IBM,IBM,I4210095996,IBM (Germany),DE,3279
+IBM,IBM,I4210113654,IBM (Canada),CA,2017
+ISEKI,Iseki,I4405275344,"Iseki & Co., Ltd. (Japan)",JP,74
+ISEKI,Iseki,I4405273599,"ISEKI POLY-TECH, INC. (Japan)",JP,4
+JOHN DEERE,Deere,I4210096981,John Deere (United States),US,1102
+JOHN DEERE,Deere,I5490798,John Deere (Germany),DE,199
+JOHN DEERE,Deere,I4210089850,John Deere (New Zealand),NZ,0
+KUBOTA,Kubota,I155744322,Kubota (Japan),JP,962
+KUBOTA,Kubota,I4405274919,Kubota Holography Laboratory Corporation (Japan),JP,90
+KUBOTA,Kubota,I4405275522,Kubota Kasui Corporation (Japan),JP,2
+KUBOTA,Kubota,I4405286004,Kubota Shokai (Japan),JP,0
+KUBOTA,Kubota,I4210088006,Kubota Research Associates (United States),US,0
+KUBOTA,Kubota,I4405273643,"Kubota Air Conditioner Co., Ltd. (Japan)",JP,3
+KUBOTA,Kverneland,I4210144991,Kverneland Group (Norway),NO,4
+KUBOTA,Kverneland,I4210132588,Kverneland Aqua (Norway),NO,0
+TOKYO KEIKI,Tokyo Keiki,I4405273876,Tokyo Keiki Inc. (Japan),JP,150
+TOPCON,Topcon,I4210139383,Topcon (Japan),JP,551
+TOPCON,Topcon,I4405264368,Topcon Corporation (Japan),JP,595
+TOPCON,Topcon,I932536944,Topcon (Netherlands),NL,34
+TOPCON,Topcon,I4210121807,Topcon (United Kingdom),GB,11
+TOPCON,Topcon,I4405273687,"Sokkia Topcon Co., Ltd. (Japan)",JP,9
+YANMAR,Yanmar,I4210096956,Yanmar (Japan),JP,652
+YANMAR,Yanmar,I4405275351,"Yanmar Agribusiness Co., Ltd. (Japan)",JP,23
