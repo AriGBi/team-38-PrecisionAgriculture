@@ -1,17 +1,17 @@
 firm,quadrant,action,families,families before,IP potential,early recognition,present,future,position,entry,robustness,note
-BAYER,Leader,,14,42,0.5,0.4634146341463415,86.16096260718685,92.42424242424242,confirmed vision,incumbent,5 of 5,
-YANMAR,Leader,,107,61,0.6074766355140186,0.23214285714285715,77.30252356339314,86.8421052631579,confirmed vision,incumbent,5 of 5,
-KINZE MANUFACTURING,Visionary,acquisition target?,6,0,0.5,,75.54679863147605,84.84848484848486,no track record,incumbent,3 of 5,few families: to verify
-CLAAS,Visionary,partner?,18,13,0.2222222222222222,0.45454545454545453,70.13746083356762,80.8130081300813,undervalued by its owner,incumbent,4 of 5,
-TOPCON,Leader,,6,7,0.3333333333333333,0.2857142857142857,85.68336162988116,80.06535947712419,confirmed vision,incumbent,3 of 5,few families: to verify
-IBM,Visionary,partner?,9,10,0.2222222222222222,0.38461538461538464,69.60551213492391,77.89634146341464,undervalued by its owner,diversifying entrant,4 of 5,few families: to verify
-BOSCH,Niche player,,5,15,0.6,0.0,59.56668473841149,74.66666666666667,bet not yet validated,incumbent,4 of 5,few families: to verify
-ISEKI,Niche player,,27,24,0.25925925925925924,0.047619047619047616,60.86493162337238,66.00877192982455,bet not yet validated,incumbent,3 of 5,
-AG LEADER TECHNOLOGY,Niche player,,7,9,0.0,0.25,66.6403823037217,65.81196581196582,undervalued by its owner,incumbent,5 of 5,few families: to verify
-AGCO,Niche player,,68,51,0.058823529411764705,0.20588235294117646,74.38322981366458,63.0,neither,incumbent,5 of 5,
-CNH,Challenger,partner?,130,190,0.08461538461538462,0.11290322580645161,76.36407867494825,62.49999999999999,neither,incumbent,4 of 5,
-KUBOTA,Challenger,partner?,159,192,0.18238993710691823,0.09941520467836257,77.36548729683741,62.25296442687747,neither,incumbent,3 of 5,
-BASF,Challenger,partner?,23,17,0.21739130434782608,0.05555555555555555,75.6937062937063,62.25296442687747,neither,incumbent,5 of 5,
+KINZE MANUFACTURING,Visionary,acquisition target?,6,0,0.5,,75.54679863147605,100.0,no track record,incumbent,3 of 5,few families: to verify
+BAYER,Leader,,14,42,0.35714285714285715,0.4634146341463415,86.16096260718685,96.66666666666667,confirmed vision,incumbent,5 of 5,
+IBM,Visionary,partner?,9,10,0.2222222222222222,0.38461538461538464,69.60551213492391,82.63888888888889,confirmed vision,diversifying entrant,5 of 5,few families: to verify
+YANMAR,Leader,,107,61,0.2803738317757009,0.23214285714285715,77.30252356339314,80.5921052631579,confirmed vision,incumbent,5 of 5,
+TOPCON,Leader,,6,7,0.16666666666666666,0.2857142857142857,85.68336162988116,78.01857585139318,confirmed vision,incumbent,2 of 5,few families: to verify
+CLAAS,Visionary,partner?,18,13,0.0,0.45454545454545453,70.13746083356762,74.11764705882354,undervalued by its owner,incumbent,4 of 5,
+AG LEADER TECHNOLOGY,Niche player,,7,9,0.14285714285714285,0.25,66.6403823037217,73.88888888888889,undervalued by its owner,incumbent,5 of 5,few families: to verify
+KUBOTA,Challenger,partner?,159,192,0.24528301886792453,0.09941520467836257,77.36548729683741,72.99465240641712,bet not yet validated,incumbent,1 of 5,
+AGCO,Niche player,,68,51,0.058823529411764705,0.20588235294117646,74.38322981366458,64.16666666666669,neither,incumbent,5 of 5,
+CNH,Challenger,partner?,130,190,0.06923076923076923,0.11290322580645161,76.36407867494825,63.76811594202898,neither,incumbent,4 of 5,
+BASF,Challenger,partner?,23,17,0.13043478260869565,0.05555555555555555,75.6937062937063,63.76811594202898,neither,incumbent,5 of 5,
+ISEKI,Niche player,,27,24,0.07407407407407407,0.047619047619047616,60.86493162337238,60.98484848484849,neither,incumbent,4 of 5,
+BOSCH,Niche player,,5,15,0.0,0.0,59.56668473841149,55.450980392156865,neither,incumbent,5 of 5,few families: to verify
 AUTONOMOUS SOLUTIONS,no future score,,0,18,,,81.07419536984754,,,diversifying entrant,,too few recent families: not on the quadrant
 TOKYO KEIKI,no future score,,1,8,,,66.07647385984427,,,diversifying entrant,,too few recent families: not on the quadrant
 AMVAC,no future score,,0,0,,,65.32425892316999,,,diversifying entrant,,too few recent families: not on the quadrant
