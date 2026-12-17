@@ -1,0 +1,2 @@
+Model family,Model,Folds,AP,Precision_top10,fixed_features
+Boosted trees,"HGB leaves=12, rate=0.03, leaf=30, weight=balanced",4,0.39306038761528583,0.42870670995670995,"n_inventors, n_applicants, academic, backward_pat, originality, new_pair, new_pair_far, n_groups, n_subclasses, n_pages_imp, claim_scope_wf_imp, claim_scope_cc_imp, claim_scope_wc_imp, inv_past_patents_imp"

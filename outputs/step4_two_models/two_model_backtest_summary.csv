@@ -1,0 +1,33 @@
+Period,Outcome,Score,Mean_Spearman,Mean_change_vs_current,Paired_years
+2012–2014,highly cited share,Current Future Score,0.698049153405521,0.0,3
+2012–2014,highly cited share,Three signals · predicted geography,0.8037677658141215,0.10571861240860037,3
+2012–2014,highly cited share,Two models,0.8371010991474548,0.13905194574193372,3
+2012–2014,highly cited share,IP potential + observed geography,0.8203645509723403,0.12231539756681924,3
+2012–2014,highly cited share,IP potential + visible-market benchmark,0.6702946694638925,-0.02775448394162855,3
+2012–2014,highly cited share,IP potential only,0.7993097377964666,0.10126058439094561,3
+2012–2014,highly cited share,baseline: volume,0.09724042000030571,-0.6008087334052153,3
+2012–2014,highly cited share,baseline: past citations,0.5277310924369748,-0.17031806096854632,3
+2012–2014,future mean markets,Current Future Score,0.5960589963462815,0.0,3
+2012–2014,future mean markets,Three signals · predicted geography,0.5067902128922545,-0.089268783454027,3
+2012–2014,future mean markets,Two models,0.30056984184770713,-0.2954891544985743,3
+2012–2014,future mean markets,IP potential + observed geography,0.3627256630129481,-0.23333333333333336,3
+2012–2014,future mean markets,IP potential + visible-market benchmark,0.3469137591178422,-0.2491452372284392,3
+2012–2014,future mean markets,IP potential only,0.3137931034482759,-0.28226589289800563,3
+2012–2014,future mean markets,baseline: volume,0.4822818409398994,-0.11377715540638207,3
+2012–2014,future mean markets,baseline: past citations,0.30992445419598363,-0.2861345421502978,3
+2015–2018,highly cited share,Current Future Score,0.6444833415448437,0.0,4
+2015–2018,highly cited share,Three signals · predicted geography,0.6419164942529584,-0.002566847291885263,4
+2015–2018,highly cited share,Two models,0.6458749176217526,0.0013915760769090402,4
+2015–2018,highly cited share,IP potential + observed geography,0.6130258548959069,-0.0314574866489367,4
+2015–2018,highly cited share,IP potential + visible-market benchmark,0.6220684993512233,-0.022414842193620332,4
+2015–2018,highly cited share,IP potential only,0.5583588342591935,-0.08612450728565013,4
+2015–2018,highly cited share,baseline: volume,0.14048430925912586,-0.5039990322857177,4
+2015–2018,highly cited share,baseline: past citations,0.4415683901887287,-0.20291495135611495,4
+2015–2018,future mean markets,Current Future Score,0.5524891774891775,0.0,4
+2015–2018,future mean markets,Three signals · predicted geography,0.4975108225108225,-0.05497835497835495,4
+2015–2018,future mean markets,Two models,0.37721861471861473,-0.17527056277056274,4
+2015–2018,future mean markets,IP potential + observed geography,0.3122835497835498,-0.24020562770562773,4
+2015–2018,future mean markets,IP potential + visible-market benchmark,0.2766774891774892,-0.2758116883116883,4
+2015–2018,future mean markets,IP potential only,0.35667763327343444,-0.19581154421574307,4
+2015–2018,future mean markets,baseline: volume,-0.056498871637424536,-0.608988049126602,4
+2015–2018,future mean markets,baseline: past citations,0.2983523114601373,-0.2541368660290402,4

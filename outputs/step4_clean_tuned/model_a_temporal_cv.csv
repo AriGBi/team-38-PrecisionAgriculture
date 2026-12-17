@@ -1,0 +1,86 @@
+Model family,Model,Folds,AP,Precision_top10
+Boosted trees,"HGB leaves=12, rate=0.03, leaf=30, weight=balanced",4,0.39306038761528583,0.42870670995670995
+Boosted trees,"HGB leaves=12, rate=0.03, leaf=30, weight=None",4,0.383511211216561,0.45806277056277056
+Extra trees,"Extra trees depth=None, leaf=5, weight=None",4,0.3818275859195919,0.4637445887445887
+Extra trees,"Extra trees depth=6, leaf=15, weight=balanced",4,0.38111001049418597,0.39082792207792205
+Extra trees,"Extra trees depth=6, leaf=5, weight=balanced",4,0.38097893659855675,0.44480519480519476
+Extra trees,"Extra trees depth=6, leaf=5, weight=None",4,0.3807114053975853,0.41761363636363635
+Extra trees,"Extra trees depth=None, leaf=15, weight=None",4,0.3779256126106931,0.3804112554112554
+Boosted trees,"HGB leaves=4, rate=0.03, leaf=30, weight=None",4,0.3778209090956303,0.43060064935064934
+Boosted trees,"HGB leaves=12, rate=0.03, leaf=30, weight=balanced, L2=0.1",4,0.376991508749262,0.42018398268398266
+Extra trees,"Extra trees depth=None, leaf=15, weight=balanced",4,0.3767975696614314,0.4135551948051948
+Extra trees,"Extra trees depth=6, leaf=15, weight=None",4,0.37607869580419445,0.3804112554112554
+Extra trees,"Extra trees depth=None, leaf=5, weight=balanced",4,0.37454145845640485,0.4637445887445887
+Random forest,"RF depth=None, leaf=15, max_features=sqrt",4,0.3734969718059171,0.2989718614718615
+Random forest,"RF depth=6, leaf=15, max_features=sqrt",4,0.3704587609832662,0.2989718614718615
+Random forest,"RF depth=3, leaf=15, max_features=0.7",4,0.3671409044282265,0.3756764069264069
+Boosted trees,"HGB leaves=12, rate=0.1, leaf=30, weight=None",4,0.3671332935029746,0.41829004329004327
+Random forest,"RF depth=3, leaf=15, max_features=sqrt",4,0.3662044302139159,0.3841991341991342
+Boosted trees,"HGB leaves=4, rate=0.03, leaf=30, weight=balanced",4,0.36407611624844904,0.36620670995670995
+Boosted trees,"HGB leaves=12, rate=0.03, leaf=30, weight=balanced, L2=1.0",4,0.36191704622846954,0.38893398268398266
+Random forest,"RF depth=3, leaf=5, max_features=sqrt",4,0.3613780331411914,0.36336580086580084
+Logistic,"Logistic C=0.01, weight=None",4,0.3558466796204909,0.34469696969696967
+Logistic,"Logistic C=0.01, weight=balanced",4,0.3537364785507596,0.38636363636363635
+Boosted trees,"HGB leaves=12, rate=0.1, leaf=30, weight=balanced",4,0.35336961499131586,0.3304924242424242
+Random forest,"RF depth=None, leaf=15, max_features=0.7",4,0.35171716807105396,0.2989718614718615
+Random forest,"RF depth=6, leaf=15, max_features=0.7",4,0.3513529582260797,0.27624458874458874
+Boosted trees,"HGB leaves=4, rate=0.03, leaf=10, weight=None",4,0.3479891575293571,0.334280303030303
+Logistic,"Logistic C=0.001, weight=balanced",4,0.34772056279983915,0.39935064935064934
+Logistic,"Logistic C=0.001, weight=None",4,0.3443054453238076,0.39935064935064934
+Boosted trees,"HGB leaves=4, rate=0.1, leaf=30, weight=None",4,0.3400179969973085,0.3434794372294372
+Boosted trees,"HGB leaves=12, rate=0.1, leaf=10, weight=None",4,0.33995731386809835,0.41761363636363635
+Boosted trees,"HGB leaves=12, rate=0.1, leaf=10, weight=balanced",4,0.339630879888031,0.36363636363636365
+Logistic,"Logistic elasticnet C=0.1, weight=None, l1_ratio=0.25",4,0.3375422762016017,0.38636363636363635
+Boosted trees,"HGB leaves=4, rate=0.1, leaf=30, weight=balanced",4,0.3360263797113145,0.36620670995670995
+Logistic,"Logistic C=0.1, weight=None",4,0.33467919208629626,0.38636363636363635
+Logistic,"Logistic elasticnet C=0.1, weight=balanced, l1_ratio=0.75",4,0.33296631460341475,0.34469696969696967
+Random forest,"RF depth=3, leaf=5, max_features=0.7",4,0.33239967580773244,0.34063852813852813
+Logistic,"Logistic l1 C=0.1, weight=balanced",4,0.33192064386743036,0.34469696969696967
+Random forest,"RF depth=6, leaf=5, max_features=sqrt",4,0.3297307247265769,0.37188852813852813
+Logistic,"Logistic elasticnet C=0.1, weight=None, l1_ratio=0.75",4,0.3290932115596147,0.32196969696969696
+Boosted trees,Boosted trees,4,0.32861938262849333,0.3494318181818182
+Logistic,"Logistic elasticnet C=0.1, weight=balanced, l1_ratio=0.25",4,0.3277454874745545,0.34469696969696967
+Logistic,"Logistic l1 C=1, weight=None",4,0.3260937775768031,0.35511363636363635
+Logistic,"Logistic elasticnet C=1, weight=None, l1_ratio=0.75",4,0.3256628454063234,0.35511363636363635
+Logistic,"Logistic C=0.1, weight=balanced",4,0.3252340505542029,0.39082792207792205
+Logistic,"Logistic l1 C=0.1, weight=None",4,0.3243937297746059,0.26799242424242425
+Logistic,"Logistic C=1, weight=None",4,0.32397928655712077,0.35511363636363635
+Logistic,"Logistic elasticnet C=1, weight=None, l1_ratio=0.25",4,0.3238464251405288,0.35511363636363635
+Random forest,"RF depth=None, leaf=5, max_features=sqrt",4,0.32373790528317176,0.4135551948051948
+Logistic,"Logistic l1 C=1, weight=balanced",4,0.32247776470972456,0.3804112554112554
+Boosted trees,"HGB leaves=12, rate=0.03, leaf=10, weight=None",4,0.3223593928822662,0.26988636363636365
+Logistic,"Logistic l1 C=10, weight=None",4,0.3205927195514487,0.39082792207792205
+Random forest,"RF depth=6, leaf=5, max_features=0.7",4,0.3200222878247047,0.3179112554112554
+Logistic,"Logistic elasticnet C=1, weight=balanced, l1_ratio=0.75",4,0.3189262162606369,0.3491612554112554
+Logistic,"Logistic elasticnet C=1, weight=balanced, l1_ratio=0.25",4,0.31814455370320516,0.3491612554112554
+SVM,"SVM C=10, gamma=0.1, weight=None",4,0.3174306859729266,0.30817099567099565
+Logistic,Standard logistic,4,0.31641395833575464,0.3491612554112554
+Boosted trees,"HGB leaves=4, rate=0.1, leaf=10, weight=None",4,0.31580747685775484,0.23863636363636365
+Logistic,"Logistic l1 C=10, weight=balanced",4,0.3136827509639502,0.3536255411255411
+Random forest,"RF depth=None, leaf=5, max_features=0.7",4,0.3132300617495645,0.3823051948051948
+Logistic,"Logistic C=10, weight=None",4,0.3114214356752126,0.42207792207792205
+Logistic,"Logistic C=10, weight=balanced",4,0.31008076342306784,0.3179112554112554
+SVM,"SVM C=0.1, gamma=0.1, weight=None",4,0.3100054644964897,0.2939664502164502
+SVM,SVM,4,0.30849191638468726,0.35836038961038963
+SVM,"SVM C=1, gamma=0.1, weight=None",4,0.30731621913250073,0.2582521645021645
+Boosted trees,"HGB leaves=4, rate=0.1, leaf=10, weight=balanced",4,0.3054741401947095,0.23863636363636365
+SVM,"SVM C=0.1, gamma=scale, weight=balanced",4,0.3033629611557966,0.28544372294372294
+SVM,"SVM C=0.1, gamma=scale, weight=None",4,0.3006763080064015,0.2939664502164502
+SVM,"SVM C=1, gamma=scale, weight=None",4,0.30040751962632056,0.2939664502164502
+Boosted trees,"HGB leaves=12, rate=0.03, leaf=10, weight=balanced",4,0.3003393559783312,0.26988636363636365
+SVM,"SVM C=0.1, gamma=0.1, weight=balanced",4,0.2990907997161728,0.20806277056277056
+Boosted trees,"HGB leaves=4, rate=0.03, leaf=10, weight=balanced, L2=1.0",4,0.2987356348172345,0.24310064935064934
+SVM,"SVM C=1, gamma=0.1, weight=balanced",4,0.296647229046504,0.3226461038961039
+SVM,"SVM C=10, gamma=scale, weight=None",4,0.29511196569684417,0.33942099567099565
+SVM,"SVM C=0.1, gamma=0.5, weight=None",4,0.2949658181503041,0.21252705627705626
+SVM,"SVM C=1, gamma=0.5, weight=None",4,0.2939506221998762,0.21252705627705626
+Boosted trees,"HGB leaves=4, rate=0.03, leaf=10, weight=balanced, L2=0.1",4,0.2924054103480618,0.26582792207792205
+Boosted trees,"HGB leaves=4, rate=0.03, leaf=10, weight=balanced",4,0.29043745620755823,0.271780303030303
+SVM,"SVM C=10, gamma=scale, weight=balanced",4,0.2853529189738984,0.31669372294372294
+SVM,"SVM C=10, gamma=0.1, weight=balanced",4,0.2845643863548777,0.31669372294372294
+SVM,"SVM C=0.1, gamma=0.5, weight=balanced",4,0.2798058134445024,0.28544372294372294
+SVM,"SVM C=1, gamma=0.5, weight=balanced",4,0.26694505423747356,0.22104978354978355
+SVM,"SVM C=10, gamma=0.5, weight=None",4,0.2475286702723387,0.15408549783549783
+SVM,"SVM C=10, gamma=0.5, weight=balanced",4,0.24500051084393115,0.15408549783549783
+Logistic,"Logistic l1 C=0.01, weight=None",4,0.19459130480802309,0.20995670995670995
+Logistic,"Logistic l1 C=0.01, weight=balanced",4,0.19459130480802309,0.20995670995670995

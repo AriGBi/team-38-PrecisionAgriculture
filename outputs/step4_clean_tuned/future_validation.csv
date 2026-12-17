@@ -1,0 +1,25 @@
+Year,Outcome,Eligible firms,Firms compared,Score,Spearman
+2015,highly cited share,11,7,future score,0.8214285714285715
+2015,highly cited share,11,7,baseline: volume,-0.03603749850782236
+2015,highly cited share,11,7,baseline: past citations,0.25226248955475655
+2015,future mean markets,11,7,future score,0.5357142857142858
+2015,future mean markets,11,7,baseline: volume,-0.07207499701564472
+2015,future mean markets,11,7,baseline: past citations,-0.25226248955475655
+2016,highly cited share,13,9,future score,0.65
+2016,highly cited share,13,9,baseline: volume,0.06666666666666667
+2016,highly cited share,13,9,baseline: past citations,0.7531446678801508
+2016,future mean markets,13,9,future score,0.7166666666666667
+2016,future mean markets,13,9,baseline: volume,0.41666666666666663
+2016,future mean markets,13,9,baseline: past citations,0.2845213189769458
+2017,highly cited share,13,10,future score,0.5349568784384567
+2017,highly cited share,13,10,baseline: volume,0.024390243902439025
+2017,highly cited share,13,10,baseline: past citations,0.09726488698881035
+2017,future mean markets,13,10,future score,0.6
+2017,future mean markets,13,10,baseline: volume,-0.12766016417281356
+2017,future mean markets,13,10,baseline: past citations,0.709090909090909
+2018,highly cited share,15,11,future score,0.8532469179729295
+2018,highly cited share,15,11,baseline: volume,0.5069178249752201
+2018,highly cited share,15,11,baseline: past citations,0.6636015163311972
+2018,future mean markets,15,11,future score,0.19090909090909092
+2018,future mean markets,15,11,baseline: volume,-0.4429269920279065
+2018,future mean markets,15,11,baseline: past citations,0.45205950732745087

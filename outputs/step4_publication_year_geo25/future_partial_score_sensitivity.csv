@@ -1,0 +1,14 @@
+firm,ER families,Rank with earlier smoothing,Rank with partial scores,Quadrant with earlier smoothing,Quadrant with partial scores
+BAYER,41,1.0,1.0,Leader,Leader
+TOPCON,7,3.0,4.0,Leader,Leader
+KUBOTA,171,7.0,6.0,Challenger,Leader
+YANMAR,56,2.0,3.0,Leader,Leader
+CNH,186,10.0,10.0,Challenger,Challenger
+BASF,18,8.0,8.0,Challenger,Challenger
+KINZE MANUFACTURING,2,4.0,2.0,Visionary,Visionary
+AGCO,68,5.0,5.0,Visionary,Visionary
+CLAAS,11,9.0,9.0,Niche player,Niche player
+IBM,13,6.0,7.0,Visionary,Niche player
+AG LEADER TECHNOLOGY,12,11.0,11.0,Niche player,Niche player
+ISEKI,21,12.0,12.0,Niche player,Niche player
+BOSCH,15,13.0,13.0,Niche player,Niche player

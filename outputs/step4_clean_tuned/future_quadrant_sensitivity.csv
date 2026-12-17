@@ -1,0 +1,131 @@
+Specification,firm,score,rank,quadrant,full_rank,full_quadrant,rank_change,quadrant_changed
+Full score,BAYER,90.94117647058825,1,Leader,1,Leader,0,False
+Full score,TOPCON,75.36613272311212,6,Leader,6,Leader,0,False
+Full score,KUBOTA,78.61111111111111,3,Leader,3,Leader,0,False
+Full score,YANMAR,85.70588235294119,2,Leader,2,Leader,0,False
+Full score,CNH,71.59782608695652,8,Challenger,8,Challenger,0,False
+Full score,BASF,77.46666666666667,5,Leader,5,Leader,0,False
+Full score,KINZE MANUFACTURING,64.50526315789473,10,Niche player,10,Niche player,0,False
+Full score,AGCO,70.30701754385966,9,Niche player,9,Niche player,0,False
+Full score,CLAAS,72.65798226164081,7,Niche player,7,Niche player,0,False
+Full score,IBM,78.16042780748664,4,Visionary,4,Visionary,0,False
+Full score,AG LEADER TECHNOLOGY,59.79933110367893,12,Niche player,12,Niche player,0,False
+Full score,ISEKI,58.57808857808858,13,Niche player,13,Niche player,0,False
+Full score,BOSCH,60.27091932457787,11,Niche player,11,Niche player,0,False
+Geography 25%,BAYER,93.08823529411765,1,Leader,1,Leader,0,False
+Geography 25%,TOPCON,72.33266590389016,8,Challenger,6,Leader,2,True
+Geography 25%,KUBOTA,78.81944444444444,4,Leader,3,Leader,1,False
+Geography 25%,YANMAR,82.13235294117648,2,Leader,2,Leader,0,False
+Geography 25%,CNH,74.27989130434784,5,Leader,8,Challenger,-3,True
+Geography 25%,BASF,73.49999999999999,7,Challenger,5,Leader,2,True
+Geography 25%,KINZE MANUFACTURING,66.63157894736842,10,Niche player,10,Niche player,0,False
+Geography 25%,AGCO,69.46271929824562,9,Niche player,9,Niche player,0,False
+Geography 25%,CLAAS,73.74930709534368,6,Visionary,7,Niche player,-1,True
+Geography 25%,IBM,81.79144385026738,3,Visionary,4,Visionary,-1,False
+Geography 25%,AG LEADER TECHNOLOGY,61.2876254180602,11,Niche player,12,Niche player,-1,False
+Geography 25%,ISEKI,58.639277389277396,12,Niche player,13,Niche player,-1,False
+Geography 25%,BOSCH,58.265478424015015,13,Niche player,11,Niche player,2,False
+Without IP potential,BAYER,89.9159663865546,2,Leader,1,Leader,1,False
+Without IP potential,TOPCON,81.57894736842104,3,Leader,6,Leader,-3,False
+Without IP potential,KUBOTA,69.44444444444444,8,Challenger,3,Leader,5,True
+Without IP potential,YANMAR,92.43697478991596,1,Leader,2,Leader,-1,False
+Without IP potential,CNH,64.78260869565217,9,Challenger,8,Challenger,1,False
+Without IP potential,BASF,77.33333333333331,4,Leader,5,Leader,-1,False
+Without IP potential,KINZE MANUFACTURING,60.57142857142857,12,Niche player,10,Niche player,2,False
+Without IP potential,AGCO,75.43859649122807,7,Niche player,9,Niche player,-2,False
+Without IP potential,CLAAS,76.52439024390243,5,Visionary,7,Niche player,-2,True
+Without IP potential,IBM,76.36363636363636,6,Visionary,4,Visionary,2,False
+Without IP potential,AG LEADER TECHNOLOGY,56.8561872909699,13,Niche player,12,Niche player,1,False
+Without IP potential,ISEKI,60.60606060606061,11,Niche player,13,Niche player,-2,False
+Without IP potential,BOSCH,62.10131332082552,10,Niche player,11,Niche player,-1,False
+Without Early Recognition,BAYER,87.05882352941177,3,Leader,1,Leader,2,False
+Without Early Recognition,TOPCON,76.08695652173913,5,Leader,6,Leader,-1,False
+Without Early Recognition,KUBOTA,87.3015873015873,1,Leader,3,Leader,-2,False
+Without Early Recognition,YANMAR,87.14285714285715,2,Leader,2,Leader,0,False
+Without Early Recognition,CNH,72.28260869565217,6,Leader,8,Challenger,-2,True
+Without Early Recognition,BASF,86.66666666666666,4,Leader,5,Leader,-1,False
+Without Early Recognition,KINZE MANUFACTURING,63.57894736842105,10,Niche player,10,Niche player,0,False
+Without Early Recognition,AGCO,67.10526315789474,8,Niche player,9,Niche player,-1,False
+Without Early Recognition,CLAAS,66.29711751662971,9,Niche player,7,Niche player,2,False
+Without Early Recognition,IBM,71.65775401069517,7,Niche player,4,Visionary,3,True
+Without Early Recognition,AG LEADER TECHNOLOGY,59.34065934065934,12,Niche player,12,Niche player,0,False
+Without Early Recognition,ISEKI,56.4102564102564,13,Niche player,13,Niche player,0,False
+Without Early Recognition,BOSCH,63.02439024390244,11,Niche player,11,Niche player,0,False
+Without Geographic Reach,BAYER,96.66666666666667,1,Leader,1,Leader,0,False
+Without Geographic Reach,TOPCON,67.27688787185355,9,Challenger,6,Leader,3,True
+Without Geographic Reach,KUBOTA,79.16666666666666,3,Leader,3,Leader,0,False
+Without Geographic Reach,YANMAR,76.1764705882353,5,Leader,2,Leader,3,False
+Without Geographic Reach,CNH,78.75,4,Leader,8,Challenger,-4,True
+Without Geographic Reach,BASF,66.88888888888889,10,Challenger,5,Leader,5,True
+Without Geographic Reach,KINZE MANUFACTURING,70.17543859649123,7,Niche player,10,Niche player,-3,False
+Without Geographic Reach,AGCO,68.05555555555556,8,Niche player,9,Niche player,-1,False
+Without Geographic Reach,CLAAS,75.56818181818181,6,Visionary,7,Niche player,-1,True
+Without Geographic Reach,IBM,87.84313725490196,2,Visionary,4,Visionary,-2,False
+Without Geographic Reach,AG LEADER TECHNOLOGY,63.76811594202898,11,Niche player,12,Niche player,-1,False
+Without Geographic Reach,ISEKI,58.74125874125875,12,Niche player,13,Niche player,-1,False
+Without Geographic Reach,BOSCH,54.92307692307693,13,Niche player,11,Niche player,2,False
+Geography 50%,BAYER,89.50980392156862,1,Leader,1,Leader,0,False
+Geography 50%,TOPCON,77.38844393592677,5,Leader,6,Leader,-1,False
+Geography 50%,KUBOTA,78.47222222222221,4,Leader,3,Leader,1,False
+Geography 50%,YANMAR,88.08823529411765,2,Leader,2,Leader,0,False
+Geography 50%,CNH,69.80978260869566,9,Challenger,8,Challenger,1,False
+Geography 50%,BASF,80.11111111111111,3,Leader,5,Leader,-2,False
+Geography 50%,KINZE MANUFACTURING,63.087719298245624,10,Niche player,10,Niche player,0,False
+Geography 50%,AGCO,70.86988304093568,8,Niche player,9,Niche player,-1,False
+Geography 50%,CLAAS,71.93043237250555,7,Niche player,7,Niche player,0,False
+Geography 50%,IBM,75.73975044563281,6,Visionary,4,Visionary,2,False
+Geography 50%,AG LEADER TECHNOLOGY,58.80713489409142,12,Niche player,12,Niche player,0,False
+Geography 50%,ISEKI,58.537296037296045,13,Niche player,13,Niche player,0,False
+Geography 50%,BOSCH,61.6078799249531,11,Niche player,11,Niche player,0,False
+Geography 75%,BAYER,85.9313725490196,3,Leader,1,Leader,2,False
+Geography 75%,TOPCON,82.4442219679634,4,Leader,6,Leader,-2,False
+Geography 75%,KUBOTA,78.125,5,Leader,3,Leader,2,False
+Geography 75%,YANMAR,94.04411764705883,1,Leader,2,Leader,-1,False
+Geography 75%,CNH,65.33967391304347,9,Challenger,8,Challenger,1,False
+Geography 75%,BASF,86.72222222222223,2,Leader,5,Leader,-3,False
+Geography 75%,KINZE MANUFACTURING,59.54385964912281,11,Niche player,10,Niche player,1,False
+Geography 75%,AGCO,72.27704678362572,6,Visionary,9,Niche player,-3,True
+Geography 75%,CLAAS,70.11155764966742,7,Niche player,7,Niche player,0,False
+Geography 75%,IBM,69.68805704099822,8,Niche player,4,Visionary,4,True
+Geography 75%,AG LEADER TECHNOLOGY,56.32664437012262,13,Niche player,12,Niche player,1,False
+Geography 75%,ISEKI,58.435314685314694,12,Niche player,13,Niche player,-1,False
+Geography 75%,BOSCH,64.95028142589119,10,Niche player,11,Niche player,-1,False
+Geography 100%,BAYER,82.35294117647058,4,Leader,1,Leader,3,False
+Geography 100%,TOPCON,87.5,3,Leader,6,Leader,-3,False
+Geography 100%,KUBOTA,77.77777777777779,5,Leader,3,Leader,2,False
+Geography 100%,YANMAR,100.0,1,Leader,2,Leader,-1,False
+Geography 100%,CNH,60.869565217391305,10,Challenger,8,Challenger,2,False
+Geography 100%,BASF,93.33333333333334,2,Leader,5,Leader,-3,False
+Geography 100%,KINZE MANUFACTURING,56.0,12,Niche player,10,Niche player,2,False
+Geography 100%,AGCO,73.68421052631578,6,Visionary,9,Niche player,-3,True
+Geography 100%,CLAAS,68.29268292682927,7,Niche player,7,Niche player,0,False
+Geography 100%,IBM,63.63636363636365,9,Niche player,4,Visionary,5,True
+Geography 100%,AG LEADER TECHNOLOGY,53.846153846153854,13,Niche player,12,Niche player,1,False
+Geography 100%,ISEKI,58.33333333333333,11,Niche player,13,Niche player,-2,False
+Geography 100%,BOSCH,68.29268292682927,7,Niche player,11,Niche player,-4,False
+IP potential only,BAYER,93.33333333333334,2,Leader,1,Leader,1,False
+IP potential only,TOPCON,60.869565217391305,10,Challenger,6,Leader,4,True
+IP potential only,KUBOTA,100.0,1,Leader,3,Leader,-2,False
+IP potential only,YANMAR,70.0,7,Challenger,2,Leader,5,True
+IP potential only,CNH,87.5,3,Leader,8,Challenger,-5,True
+IP potential only,BASF,77.77777777777779,5,Leader,5,Leader,0,False
+IP potential only,KINZE MANUFACTURING,73.68421052631578,6,Visionary,10,Niche player,-4,True
+IP potential only,AGCO,58.33333333333333,11,Niche player,9,Niche player,2,False
+IP potential only,CLAAS,63.63636363636365,9,Niche player,7,Niche player,2,False
+IP potential only,IBM,82.35294117647058,4,Visionary,4,Visionary,0,False
+IP potential only,AG LEADER TECHNOLOGY,66.66666666666667,8,Niche player,12,Niche player,-4,False
+IP potential only,ISEKI,53.846153846153854,13,Niche player,13,Niche player,0,False
+IP potential only,BOSCH,56.0,12,Niche player,11,Niche player,1,False
+Early Recognition only,BAYER,100.0,1,Leader,1,Leader,0,False
+Early Recognition only,TOPCON,73.68421052631578,6,Leader,6,Leader,0,False
+Early Recognition only,KUBOTA,58.33333333333333,11,Challenger,3,Leader,8,True
+Early Recognition only,YANMAR,82.35294117647058,4,Leader,2,Leader,2,False
+Early Recognition only,CNH,70.0,7,Challenger,8,Challenger,-1,False
+Early Recognition only,BASF,56.0,12,Challenger,5,Leader,7,True
+Early Recognition only,KINZE MANUFACTURING,66.66666666666667,8,Niche player,10,Niche player,-2,False
+Early Recognition only,AGCO,77.77777777777779,5,Visionary,9,Niche player,-4,True
+Early Recognition only,CLAAS,87.5,3,Visionary,7,Niche player,-4,True
+Early Recognition only,IBM,93.33333333333334,2,Visionary,4,Visionary,-2,False
+Early Recognition only,AG LEADER TECHNOLOGY,60.869565217391305,10,Niche player,12,Niche player,-2,False
+Early Recognition only,ISEKI,63.63636363636365,9,Niche player,13,Niche player,-4,False
+Early Recognition only,BOSCH,53.846153846153854,13,Niche player,11,Niche player,2,False
